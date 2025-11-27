@@ -1,0 +1,46 @@
+# --- Python build + bytecode --------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --- Virtualenvs --------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# --- Packaging / build artifacts ---------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Tool caches --------------------------------------------------
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.cache/
+
+# --- Editors / IDEs ----------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Local env / secrets -----------------------------------------
+.env
+.env.*
+*.log
+
+# --- Governance Engine runtime outputs ---------------------------
+# Per-project reports and snapshots live in other repos, but this repo
+# also has its own docs folders. We keep the directories, ignore data.
+docs/governance_reports/*
+!docs/governance_reports/.gitkeep
+
+docs/snapshots/*
+!docs/snapshots/.gitkeep

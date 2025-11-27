@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "governance_engine"
+version = "1.0.0"
+description = "Lightweight governance scanner for Python projects."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "3z/inmoa" }
+]
+dependencies = [
+  "PyYAML>=6.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0"
+]
+
+[project.scripts]
+gov = "governance_engine.cli.main:main"
+
+[tool.setuptools]
+packages = ["governance_engine"]
